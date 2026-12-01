@@ -1,11 +1,10 @@
 # Despliegue en AWS
 
-> **Estado del documento:** plantilla lista. Los campos marcados con **COMPLETAR** se llenan con los datos reales después de desplegar (guía: parte E de [MANUAL.md](../MANUAL.md)). Las capturas van en `docs/despliegue/` (ver [despliegue/LEEME.md](despliegue/LEEME.md)).
-
 - **Región:** us-east-2 (Ohio)
-- **Fecha del despliegue:** COMPLETAR (AAAA-MM-DD)
+- **Fecha del despliegue:** 2026-12-01
 - **Recursos:** `donau-vpc`, `sg-donau-web`, `donau-web` (t3.micro)
-- **Estado actual:** COMPLETAR (debe decir: detenida; la IP pública cambia cada vez que se enciende)
+- **Estado actual:** detenida (stopped, no terminada). La VPC se conserva. La IP pública cambia cada vez que se enciende.
+- **Prueba de encendido y apagado:** se detuvo y se volvió a encender una vez. La IP pasó de 18.224.64.187 a 3.148.253.160, los tres contenedores volvieron en estado `Up (healthy)` sin intervención y la donación de prueba seguía guardada (el volumen `donau_datos` conserva los datos). Después se detuvo de nuevo.
 
 ## Arquitectura de despliegue
 
@@ -30,9 +29,9 @@ Se hacen desde el computador (no desde el servidor), con la instancia encendida 
 
 | Prueba | Resultado esperado | Resultado obtenido | Captura |
 |---|---|---|---|
-| `curl http://IP/api/health` | 200 OK | COMPLETAR | ![](despliegue/prueba-health.png) |
-| `curl IP:3000` | timeout | COMPLETAR | ![](despliegue/prueba-3000.png) |
-| `Test-NetConnection IP -Port 5432` | False | COMPLETAR | ![](despliegue/prueba-5432.png) |
+| `curl http://IP/api/health` | 200 OK | `HTTP/1.1 200 OK` y `{"estado":"ok"}` respondidos por nginx en 18.224.64.187:80 | ![](despliegue/prueba-health.png) |
+| `curl IP:3000` | timeout | `Connection timed out after 5014 milliseconds` | ![](despliegue/prueba-3000.png) |
+| `Test-NetConnection IP -Port 5432` | False | `TcpTestSucceeded : False` | ![](despliegue/prueba-5432.png) |
 
 ## Evidencia
 
@@ -53,5 +52,5 @@ Precios de lista en us-east-2 Ohio (a verificar en la calculadora de AWS y en Bi
 
 **Comparación con el RNF de costo ([RNF-7](rnf.md): ≤ 1,00 USD al mes):** dejarla encendida todo el mes pasa del presupuesto unas 12 veces; encendida solo unas 10 horas al mes y detenida el resto, el estimado queda en 0,95 USD y cumple. Por eso la instancia se detiene al terminar cada práctica.
 
-- **Gasto acumulado de la cuenta (Billing → Bills):** COMPLETAR (USD y fecha de la consulta).
-- **Costo real del mes frente a la estimación:** COMPLETAR.
+- **Gasto acumulado de la cuenta (Billing and Cost Management → Cost Explorer):** 0,00 USD, consultado el 2026-12-01. AWS tarda hasta 24 horas en reflejar el consumo, así que el gasto de hoy aún no aparece.
+- **Costo real del mes frente a la estimación:** la instancia estuvo encendida unos 40 minutos el día del despliegue (incluida la prueba de encendido), lo que equivale a menos de 0,15 USD de cómputo e IPv4 según los precios de la tabla, más el disco de 10 GiB (0,80 USD al mes prorrateado). Está dentro del RNF-7. Se vuelve a revisar Billing en 24 horas para confirmar la cifra real.
