@@ -1,0 +1,25 @@
+{
+  "grupo": 11,
+  "slug": "donau",
+  "nombre": "DonaU",
+  "dominio": "Donaciones únicas y recurrentes para una fundación",
+  "lema": "Dona una vez o cada mes, y que nunca te cobren doble.",
+  "color": "#8a2f7a",
+  "recurso": {
+    "plural": "Campañas",
+    "singular": "Campaña",
+    "nombre": "Campaña",
+    "detalle": "Beneficiarios",
+    "categoria": "Causa",
+    "cantidad": "Recaudado (COP)"
+  },
+  "accion": {
+    "boton": "Donar",
+    "plural": "Donaciones",
+    "persona": "Donante",
+    "modo": "sumar_monto",
+    "unico": false,
+    "anonimo": false,
+    "monto": "Monto (COP)"
+  }
+}
