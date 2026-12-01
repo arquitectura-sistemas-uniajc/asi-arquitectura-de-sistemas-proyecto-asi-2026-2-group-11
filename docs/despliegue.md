@@ -2,7 +2,7 @@
 
 > **Estado del documento:** plantilla lista. Los campos marcados con **COMPLETAR** se llenan con los datos reales después de desplegar (guía: parte E de [MANUAL.md](../MANUAL.md)). Las capturas van en `docs/despliegue/` (ver [despliegue/LEEME.md](despliegue/LEEME.md)).
 
-- **Región:** us-east-1
+- **Región:** us-east-2 (Ohio)
 - **Fecha del despliegue:** COMPLETAR (AAAA-MM-DD)
 - **Recursos:** `donau-vpc`, `sg-donau-web`, `donau-web` (t3.micro)
 - **Estado actual:** COMPLETAR (debe decir: detenida; la IP pública cambia cada vez que se enciende)
@@ -42,7 +42,7 @@ Se hacen desde el computador (no desde el servidor), con la instancia encendida 
 
 ## Costo
 
-Precios de lista en us-east-1 (a verificar en la calculadora de AWS y en Billing → Bills; si la cuenta tiene capa gratuita, el gasto real puede ser menor):
+Precios de lista en us-east-2 Ohio (a verificar en la calculadora de AWS y en Billing → Bills; si la cuenta tiene capa gratuita, el gasto real puede ser menor):
 
 | Concepto | Precio | Encendida las 24 h (730 h) | Encendida 10 h al mes | Detenida |
 |---|---|---|---|---|

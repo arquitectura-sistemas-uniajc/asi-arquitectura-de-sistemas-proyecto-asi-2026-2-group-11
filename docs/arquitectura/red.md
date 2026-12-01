@@ -8,7 +8,7 @@ Diagrama: ![Plan de red](red.png) (fuente editable: [red.drawio](red.drawio)).
 
 | Recurso | Nombre | CIDR | Para qué sirve |
 |---|---|---|---|
-| VPC | `donau-vpc` | 10.0.0.0/16 | Red privada del proyecto en us-east-1 |
+| VPC | `donau-vpc` | 10.0.0.0/16 | Red privada del proyecto en us-east-2 (Ohio) |
 | Subred pública | `donau-publica` | 10.0.1.0/24 | Aquí vive la EC2 `donau-web` con IP pública |
 | Subred privada | `donau-privada` | 10.0.2.0/24 | Vacía por ahora; reservada para una base de datos gestionada |
 | Internet Gateway | `donau-igw` | — | Salida y entrada a internet de la subred pública |
