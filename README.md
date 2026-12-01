@@ -9,7 +9,7 @@ Proyecto del curso **Arquitectura de Sistemas Computacionales**, UNIAJC, grupo d
 | Nombre | Usuario de GitHub |
 |---|---|
 | Juan Camilo López Botero | juan-lop-arquitec |
-| Luis Alberto Yampuezan C. | COMPLETAR |
+| Luis Alberto Yampuezan C. | LuisYampuezan95 |
 | Jarol David Palechor | COMPLETAR |
 
 ## Documentos del Hito 1
