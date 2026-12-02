@@ -10,7 +10,7 @@ Revisado por: Jarol David Palechor · Fecha: 2026-12-01
 
 |---|---|---|
 
-| README con descripción, integrantes con usuario y enlaces | falta | Faltan los dos usuarios de GitHub en la tabla de integrantes (los completa Luis) |
+| | README con descripción, integrantes con usuario y enlaces | ok | Integrantes con su usuario de GitHub y enlaces a todos los documentos |
 
 | rnf.md con ocho RNF de cinco partes (uno de costo y uno de RTO/RPO) | ok | 8 RNF con atributo, métrica, umbral, condición de carga y verificación |
 
