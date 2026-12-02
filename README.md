@@ -10,7 +10,7 @@ Proyecto del curso **Arquitectura de Sistemas Computacionales**, UNIAJC, grupo d
 |---|---|
 | Juan Camilo López Botero | juan-lop-arquitec |
 | Luis Alberto Yampuezan C. | LuisYampuezan95 |
-| Jarol David Palechor | COMPLETAR |
+| Jarol David Palechor | jpalechorn |
 
 ## Documentos del Hito 1
 
